@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    container_name: iro_dori
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./src:/app/src
+      - ./images:/app/data
+      - ./etc:/app/etc
+      - ./csv:/app/csv
+    stdin_open: true
+    tty: true
